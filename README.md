@@ -27,8 +27,8 @@ Three separate components are required:
 
 | Component | Version | Install |
 | --- | --- | --- |
-| Playback launcher | 1.1 | Install once and select as IPTVnator's VLC-style external player |
-| Metadata service | 0.1.2 | Install once as a macOS LaunchAgent |
+| [Playback launcher](docs/LAUNCHER.md) | 1.1 | Install once and select as IPTVnator's VLC-style external player |
+| [Metadata service](docs/METADATA_COMPANION.md) | 0.1.2 | Install once as a macOS LaunchAgent |
 | IINA plugin | 0.1.2 | Install .iinaplgz in IINA Settings → Plugins |
 
 Download the three assets from the release and follow [Installation](docs/INSTALLATION.md), or use its Git-based installation method. The .iinaplgz alone does not install the launcher or metadata service. Use a permanent folder for the service.
@@ -45,4 +45,4 @@ Existing users should follow [Operations](docs/OPERATIONS.md), not reinstall the
 
 Programme data and artwork depend on the provider. The companion does not invent missing times or guarantee native macOS artwork refresh. It is a localhost service, never a public API.
 
-[Architecture](docs/ARCHITECTURE.md) · [Security](SECURITY.md) · [Changelog](CHANGELOG.md) · MIT license.
+[Architecture](docs/ARCHITECTURE.md) · [Verification](docs/TESTING.md) · [Security](SECURITY.md) · [Changelog](CHANGELOG.md) · MIT license.
